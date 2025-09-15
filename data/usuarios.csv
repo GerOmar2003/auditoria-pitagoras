@@ -1,0 +1,6 @@
+﻿usuario;password;nombre;rol;activo;fecha_creacion
+admin;(MD5)admin123;Administrador;administrador;VERDADERO;2025-01-01 09:00:00
+cajero1;(MD5)cajero123;Cajero Principal;cajero;VERDADERO;2025-01-10 09:30:00
+cajero2;(MD5)cajero234;Cajero Secundario;cajero;VERDADERO;2025-02-05 10:00:00
+cajero3;(MD5)cajero345;Cajero Reemplazo;cajero;VERDADERO;2025-03-12 11:00:00
+cajero4;(MD5)cajero456;Cajero Tarde;cajero;VERDADERO;2025-04-20 08:45:00

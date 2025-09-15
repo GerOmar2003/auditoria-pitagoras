@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>📊 Auditoría Pitágoras</title>
+
+  <!-- TailwindCSS -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+
+  <!-- DataTables -->
+  <link href="https://cdn.datatables.net/1.13.4/css/jquery.dataTables.min.css" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gray-100 text-gray-900">
+
+  <!-- Encabezado -->
+  <header class="p-5 bg-indigo-700 text-white text-center">
+    <h1 class="text-3xl font-bold">Sistema de Auditoría Pitágoras</h1>
+    <p class="text-sm">Monitoreo de movimientos, boletas, tickets y usuarios</p>
+  </header>
+
+  <!-- Panel de gráficos -->
+  <main class="p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div class="bg-white p-4 rounded-xl shadow">
+      <h2 class="text-lg font-bold mb-2">📈 Boletas por Mes</h2>
+      <canvas id="graficoBoletas"></canvas>
+    </div>
+
+    <div class="bg-white p-4 rounded-xl shadow">
+      <h2 class="text-lg font-bold mb-2">👨‍💼 Distribución por Cajeros</h2>
+      <canvas id="graficoCajeros"></canvas>
+    </div>
+  </main>
+
+  <!-- Tabla de boletas -->
+  <section class="p-6">
+    <div class="bg-white p-4 rounded-xl shadow">
+      <h2 class="text-lg font-bold mb-2">🔎 Buscar Boletas</h2>
+      <table id="tablaBoletas" class="display w-full"></table>
+    </div>
+  </section>
+
+  <!-- Scripts propios -->
+  <script src="js/utils.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/tables.js"></script>
+</body>
+</html>
